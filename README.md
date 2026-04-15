@@ -1,2 +1,1 @@
-# SupportURL.github.io
-Support Contact Info for TPCCo Apps
+For support, feedback, or feature requests related to this app, please feel free to get in touch directly. You can reach us via email at **submitfortniteformula@gmail.com**, We aim to respond to all inquiries within 24–48 hours. Whether you’re experiencing a technical issue, have suggestions for improving the app, or just want to share your thoughts, we’re always open to hearing from users. Your feedback helps us continue to improve and deliver the best possible experience.
